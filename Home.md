@@ -1,0 +1,6 @@
+Welcome to the RealDrum wiki!
+
+I clone it from this app
+https://play.google.com/store/apps/details?id=br.com.rodrigokolb.realdrum&hl=en
+
+I do not take responsibility for anyone use commercial purposes.
